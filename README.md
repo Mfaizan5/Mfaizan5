@@ -4,7 +4,7 @@ I build production-minded ML systems end-to-end: data ingestion  training  evalu
 Focused on reproducibility (DVC + Git), automation (CI/CD), and containerized runtimes (Docker).
 
 - Portfolio: https://faizan.works
-- LinkedIn: https://linkedin.com/in/muhammad-faizan-a822142a8
+- LinkedIn: https://linkedin.com/in/faizan-ai
 - Email: mfaizanofficial8@gmail.com
 
 ## What Im working on
